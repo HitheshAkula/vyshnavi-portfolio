@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#400F20" />
+  <rect x="6" y="6" width="52" height="52" rx="10" fill="none" stroke="#D4AF77" stroke-opacity="0.7" stroke-width="1.2" />
+  <path d="M32 10 L35 13 L32 16 L29 13 Z" fill="#D4AF77" fill-opacity="0.85" />
+  <text
+    x="32"
+    y="39"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="18"
+    font-weight="500"
+    letter-spacing="2"
+    fill="#FAF6EF"
+  >BSV</text>
+  <path d="M22 46 L42 46" stroke="#D4AF77" stroke-width="1" stroke-opacity="0.7" />
+</svg>
